@@ -1,4 +1,4 @@
-# BankResolve V3 🏦
+# BankResolve 🏦
 ### Banking Complaint, Dispute & Incident Management System
 
 BankResolve is a Java-based web application designed to simplify banking complaint handling, transaction dispute resolution, and incident management. It provides dedicated portals for customers, support officers, and administrators, with automated SLA monitoring, escalation workflows, reporting, and audit tracking.
