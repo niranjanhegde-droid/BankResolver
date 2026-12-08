@@ -1,0 +1,53 @@
+
+# Java compiled files
+*.class
+
+# Maven build output
+target/
+*.jar
+*.war
+
+# IDE files
+.idea/
+.vscode/
+.nb-gradle/
+*.iml
+
+# NetBeans
+nbproject/private/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.properties
+application-secrets.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.backup
+*.sql.gz
+
+# Uploaded documents and generated reports
+uploads/
+storage/
+generated-reports/
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE and operating system
+.vs/
+.DS_Store
+Thumbs.db

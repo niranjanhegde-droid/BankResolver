@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<defs>
+<radialGradient id="a" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3b82f6" stop-opacity=".22"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<radialGradient id="b" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#14b8a6" stop-opacity=".14"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+<pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".05"/></pattern>
+</defs>
+<circle cx="700" cy="150" r="420" fill="url(#a)"/><circle cx="880" cy="520" r="300" fill="url(#b)"/>
+<rect width="900" height="700" fill="url(#d)"/></svg>

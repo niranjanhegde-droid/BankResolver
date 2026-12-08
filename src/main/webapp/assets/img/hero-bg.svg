@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+<radialGradient id="a" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3b82f6" stop-opacity=".55"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<radialGradient id="b" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#14b8a6" stop-opacity=".40"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+<radialGradient id="c" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".30"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="1600" height="900" fill="url(#fade)"/></mask>
+</defs>
+<circle cx="1300" cy="180" r="480" fill="url(#a)"/>
+<circle cx="250" cy="760" r="420" fill="url(#b)"/>
+<circle cx="820" cy="40" r="300" fill="url(#c)"/>
+<rect width="1600" height="900" fill="url(#grid)" mask="url(#m)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="1.5">
+<circle cx="1280" cy="260" r="180"/><circle cx="1280" cy="260" r="280"/><circle cx="1280" cy="260" r="400"/>
+</g>
+<g fill="#fff" fill-opacity=".07">
+<rect x="90" y="650" width="26" height="120" rx="6"/><rect x="132" y="600" width="26" height="170" rx="6"/>
+<rect x="174" y="560" width="26" height="210" rx="6"/><rect x="216" y="620" width="26" height="150" rx="6"/>
+<rect x="258" y="520" width="26" height="250" rx="6"/>
+</g>
+<g fill="#7dd3fc" fill-opacity=".5"><circle cx="420" cy="180" r="3"/><circle cx="980" cy="120" r="2.5"/><circle cx="1450" cy="520" r="3"/><circle cx="700" cy="420" r="2"/><circle cx="1150" cy="700" r="2.5"/></g>
+</svg>
