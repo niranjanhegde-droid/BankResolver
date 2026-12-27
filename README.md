@@ -367,6 +367,7 @@ GitHub: [@niranjanhegde-droid](https://github.com/niranjanhegde-droid)
 ## 📄 License
 
 This project is developed for academic and educational purposes. 
+
 ---
 
 ## Screenshots
