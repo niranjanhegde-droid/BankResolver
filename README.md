@@ -366,6 +366,38 @@ GitHub: [@niranjanhegde-droid](https://github.com/niranjanhegde-droid)
 
 ## 📄 License
 
-This project is developed for academic and educational purposes. Add an appropriate open-source license before permitting reuse or redistribution.
-
+This project is developed for academic and educational purposes. 
 ---
+
+## Screenshots
+
+<img width="1912" height="973" alt="Screenshot 2026-12-25 181630" src="https://github.com/user-attachments/assets/ea631418-45f1-45c8-ab73-c5ea5ae98964" />
+
+<img width="1910" height="878" alt="Screenshot 2026-12-25 181651" src="https://github.com/user-attachments/assets/dee20390-644b-4235-92ea-1e3519e45323" />
+
+<img width="1917" height="867" alt="Screenshot 2026-12-25 181720" src="https://github.com/user-attachments/assets/af520fee-d870-433c-ad70-a0568598f8ff" />
+
+<img width="1917" height="866" alt="Screenshot 2026-12-25 181736" src="https://github.com/user-attachments/assets/7c2041bb-f9d7-48ba-aaab-bfba951cd58a" />
+
+<img width="1917" height="881" alt="Screenshot 2026-12-27 155845" src="https://github.com/user-attachments/assets/3b739fbf-b05a-41e6-8830-80ab36efe27c" />
+
+<img width="1917" height="718" alt="Screenshot 2026-12-27 155902" src="https://github.com/user-attachments/assets/596a7b1f-e984-429f-9668-3d72b4488c7e" />
+
+<img width="1917" height="856" alt="Screenshot 2026-12-25 181918" src="https://github.com/user-attachments/assets/f857d6d4-d241-439f-9e9f-3c06717f0bbd" />
+
+<img width="1917" height="632" alt="Screenshot 2026-12-27 160419" src="https://github.com/user-attachments/assets/56859aaa-f5ef-4def-ba51-8bdf761cf501" />
+
+<img width="1917" height="616" alt="Screenshot 2026-12-25 181758" src="https://github.com/user-attachments/assets/3390a4a5-47df-4a41-83ac-dd1f790687f7" />
+
+<img width="1917" height="872" alt="Screenshot 2026-12-25 181811" src="https://github.com/user-attachments/assets/6d9420e7-6cd5-400e-9090-7e391ebb1bb5" />
+
+<img width="1917" height="878" alt="Screenshot 2026-12-25 181841" src="https://github.com/user-attachments/assets/fa9cd1f7-4ca2-4273-b8a8-859869665778" />
+
+
+
+
+
+
+
+
+
